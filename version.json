@@ -1,7 +1,7 @@
 {
-  "version": "4.0.0",
-  "versionCode": 4,
+  "version": "5.0.0",
+  "versionCode": 5,
   "url": "https://github.com/josekeru/mi-rincon-de-sastre-dist/releases/latest/download/mi-rincon-de-sastre.apk",
-  "changelog": "Ubicación con mapa: busca la dirección o márcala en el mapa, y abre Google Maps para ir andando o en coche.",
+  "changelog": "Nuevo botón Ir a la ubicación, que abre Google Maps",
   "forceUpdate": false
 }
