@@ -1,7 +1,7 @@
 {
-  "version": "7.0.0",
-  "versionCode": 7,
+  "version": "8.0.0",
+  "versionCode": 8,
   "url": "https://github.com/josekeru/mi-rincon-de-sastre-dist/releases/latest/download/mi-rincon-de-sastre.apk",
-  "changelog": "Horas partidas, apartados plegables y modo trabajo a turnos (días libres y rueda)",
+  "changelog": "Días compensados, jornada intensiva, botón Añadir otro evento y quitar tipos que ya no uses",
   "forceUpdate": false
 }
