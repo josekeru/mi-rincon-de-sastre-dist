@@ -1,7 +1,7 @@
 {
-  "version": "16.0.0",
-  "versionCode": 16,
+  "version": "17.0.0",
+  "versionCode": 17,
   "url": "https://github.com/josekeru/mi-rincon-de-sastre-dist/releases/latest/download/mi-rincon-de-sastre.apk",
-  "changelog": "Widgets a elegir y apuntar hablando o escribiendo",
+  "changelog": "Widgets a elegir, apuntar hablando o escribiendo y botones de añadir arriba",
   "forceUpdate": false
 }
