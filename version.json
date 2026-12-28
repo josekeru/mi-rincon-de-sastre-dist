@@ -1,7 +1,7 @@
 {
-  "version": "15.0.0",
-  "versionCode": 15,
+  "version": "16.0.0",
+  "versionCode": 16,
   "url": "https://github.com/josekeru/mi-rincon-de-sastre-dist/releases/latest/download/mi-rincon-de-sastre.apk",
-  "changelog": "Cuenta atrás: elegir días y horas o solo días",
+  "changelog": "Widgets a elegir y apuntar hablando o escribiendo",
   "forceUpdate": false
 }
